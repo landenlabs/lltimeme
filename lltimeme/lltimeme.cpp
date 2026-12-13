@@ -61,7 +61,7 @@
 //     Bytes Other:        650072
 //
 
-#define VERSION "v6.05.27"
+#define VERSION "v6.12.10"
 
 #include <windows.h>
 #include <stdio.h>
@@ -157,7 +157,7 @@ int _tmain( int argc, TCHAR *argv[] )
 {
     if (argc == 1)
     {
-        #define _VERSION "v1.4"
+        #define _VERSION "v6.12.10"
         char sUsage[] =
             "\n"
             "llTimeMe  " _VERSION " - " __DATE__ "\n"
